@@ -1,0 +1,146 @@
+{
+  "cross_validated_c_index": {
+    "fold_scores": [
+      0.8560905867874039,
+      0.8553946229922184,
+      0.8700795109086282,
+      0.8622213107049163,
+      0.8595923909278579
+    ],
+    "mean": 0.860675684464205,
+    "std": 0.005935216258389596
+  },
+  "train_holdout": {
+    "train_rows": 5634,
+    "holdout_rows": 1409,
+    "train_event_rate": 0.2653532126375577,
+    "holdout_event_rate": 0.2654364797728886,
+    "train_c_index": 0.8643504886842034,
+    "holdout_c_index": 0.8501718440367225,
+    "holdout_calibration": {
+      "6": {
+        "weighted_absolute_calibration_error": 0.031009010159967064,
+        "bin_summary": [
+          {
+            "bin": 1,
+            "n": 282,
+            "mean_predicted_event_prob": 0.010348155924437445,
+            "observed_event_prob_km": 0.0,
+            "absolute_error": 0.010348155924437445
+          },
+          {
+            "bin": 2,
+            "n": 282,
+            "mean_predicted_event_prob": 0.028512823669111204,
+            "observed_event_prob_km": 0.0072202166064978535,
+            "absolute_error": 0.02129260706261335
+          },
+          {
+            "bin": 3,
+            "n": 281,
+            "mean_predicted_event_prob": 0.06688268005687298,
+            "observed_event_prob_km": 0.08290986773349907,
+            "absolute_error": 0.016027187676626087
+          },
+          {
+            "bin": 4,
+            "n": 282,
+            "mean_predicted_event_prob": 0.14823315686574626,
+            "observed_event_prob_km": 0.13452655496519317,
+            "absolute_error": 0.01370660190055309
+          },
+          {
+            "bin": 5,
+            "n": 282,
+            "mean_predicted_event_prob": 0.32953147513535797,
+            "observed_event_prob_km": 0.42314884634088057,
+            "absolute_error": 0.0936173712055226
+          }
+        ]
+      },
+      "12": {
+        "weighted_absolute_calibration_error": 0.020871772990428913,
+        "bin_summary": [
+          {
+            "bin": 1,
+            "n": 282,
+            "mean_predicted_event_prob": 0.016028334144132184,
+            "observed_event_prob_km": 0.0,
+            "absolute_error": 0.016028334144132184
+          },
+          {
+            "bin": 2,
+            "n": 282,
+            "mean_predicted_event_prob": 0.043933589709199125,
+            "observed_event_prob_km": 0.0072202166064978535,
+            "absolute_error": 0.03671337310270127
+          },
+          {
+            "bin": 3,
+            "n": 281,
+            "mean_predicted_event_prob": 0.10185009031669877,
+            "observed_event_prob_km": 0.11864313304384944,
+            "absolute_error": 0.016793042727150667
+          },
+          {
+            "bin": 4,
+            "n": 282,
+            "mean_predicted_event_prob": 0.2200338077585849,
+            "observed_event_prob_km": 0.2270369957116155,
+            "absolute_error": 0.007003187953030621
+          },
+          {
+            "bin": 5,
+            "n": 282,
+            "mean_predicted_event_prob": 0.45999699063604493,
+            "observed_event_prob_km": 0.48780345407868086,
+            "absolute_error": 0.02780646344263593
+          }
+        ]
+      }
+    }
+  },
+  "model_comparison_holdout_c_index": {
+    "cox_ph": 0.8501718440367225,
+    "weibull_aft": 0.8515471475543576
+  },
+  "km_logrank_p_values": {
+    "Contract": 0.0,
+    "Internet Service": 1.1408931448715698e-113,
+    "Payment Method": 3.0665292229494843e-187
+  },
+  "ph_assumption_lowest_p": [
+    {
+      "covariate": "Contract_Two year",
+      "p_value": 3.999524065557351e-06
+    },
+    {
+      "covariate": "Multiple Lines_Yes",
+      "p_value": 0.00012292614937891552
+    },
+    {
+      "covariate": "Dependents_Yes",
+      "p_value": 0.0008015332159670192
+    },
+    {
+      "covariate": "Streaming TV_Yes",
+      "p_value": 0.002161722320998526
+    },
+    {
+      "covariate": "Partner_Yes",
+      "p_value": 0.002743043745540414
+    },
+    {
+      "covariate": "Payment Method_Mailed check",
+      "p_value": 0.0032902165944392638
+    },
+    {
+      "covariate": "Contract_One year",
+      "p_value": 0.004154674506475423
+    },
+    {
+      "covariate": "Streaming Movies_Yes",
+      "p_value": 0.004458872305999071
+    }
+  ]
+}

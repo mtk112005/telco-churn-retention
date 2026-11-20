@@ -1,0 +1,128 @@
+{
+  "assumptions": {
+    "save_rate": 0.3,
+    "offer_cost": 50.0,
+    "margin": 0.6
+  },
+  "customers": 1409,
+  "contact_everyone_profit": 18781.94457555426,
+  "policy_contacts": 628,
+  "policy_profit": 46746.25655449064,
+  "best_possible_k_by_strategy": {
+    "random": 1397,
+    "churn_probability": 669,
+    "expected_gain": 663
+  },
+  "max_profit_by_strategy": {
+    "random": 19050.853059709665,
+    "churn_probability": 45923.79565032024,
+    "expected_gain": 47522.16511466196
+  },
+  "sensitivity": [
+    {
+      "save_rate": 0.1,
+      "offer_cost": 25,
+      "contacts": 486,
+      "policy_profit": 10819,
+      "contact_everyone_profit": -5481
+    },
+    {
+      "save_rate": 0.1,
+      "offer_cost": 50,
+      "contacts": 181,
+      "policy_profit": 2429,
+      "contact_everyone_profit": -40706
+    },
+    {
+      "save_rate": 0.1,
+      "offer_cost": 100,
+      "contacts": 12,
+      "policy_profit": -67,
+      "contact_everyone_profit": -111156
+    },
+    {
+      "save_rate": 0.2,
+      "offer_cost": 25,
+      "contacts": 724,
+      "policy_profit": 37074,
+      "contact_everyone_profit": 24263
+    },
+    {
+      "save_rate": 0.2,
+      "offer_cost": 50,
+      "contacts": 486,
+      "policy_profit": 21638,
+      "contact_everyone_profit": -10962
+    },
+    {
+      "save_rate": 0.2,
+      "offer_cost": 100,
+      "contacts": 181,
+      "policy_profit": 4859,
+      "contact_everyone_profit": -81412
+    },
+    {
+      "save_rate": 0.3,
+      "offer_cost": 25,
+      "contacts": 814,
+      "policy_profit": 64553,
+      "contact_everyone_profit": 54007
+    },
+    {
+      "save_rate": 0.3,
+      "offer_cost": 50,
+      "contacts": 628,
+      "policy_profit": 46746,
+      "contact_everyone_profit": 18782
+    },
+    {
+      "save_rate": 0.3,
+      "offer_cost": 100,
+      "contacts": 355,
+      "policy_profit": 23295,
+      "contact_everyone_profit": -51668
+    },
+    {
+      "save_rate": 0.4,
+      "offer_cost": 25,
+      "contacts": 882,
+      "policy_profit": 93385,
+      "contact_everyone_profit": 83751
+    },
+    {
+      "save_rate": 0.4,
+      "offer_cost": 50,
+      "contacts": 724,
+      "policy_profit": 74148,
+      "contact_everyone_profit": 48526
+    },
+    {
+      "save_rate": 0.4,
+      "offer_cost": 100,
+      "contacts": 486,
+      "policy_profit": 43276,
+      "contact_everyone_profit": -21924
+    },
+    {
+      "save_rate": 0.5,
+      "offer_cost": 25,
+      "contacts": 927,
+      "policy_profit": 121637,
+      "contact_everyone_profit": 113495
+    },
+    {
+      "save_rate": 0.5,
+      "offer_cost": 50,
+      "contacts": 781,
+      "policy_profit": 100438,
+      "contact_everyone_profit": 78270
+    },
+    {
+      "save_rate": 0.5,
+      "offer_cost": 100,
+      "contacts": 563,
+      "policy_profit": 66404,
+      "contact_everyone_profit": 7820
+    }
+  ]
+}

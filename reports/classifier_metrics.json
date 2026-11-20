@@ -1,0 +1,50 @@
+{
+  "cv_roc_auc": {
+    "logistic": {
+      "mean": 0.8608571183356947,
+      "std": 0.014392595875061726
+    },
+    "xgboost": {
+      "mean": 0.8607557043828283,
+      "std": 0.015098013038310593
+    }
+  },
+  "holdout": {
+    "logistic": {
+      "roc_auc": 0.8530522617479139,
+      "pr_auc": 0.6632505594858984,
+      "brier": 0.13387930843087403,
+      "top_decile_lift": 2.879354469060351
+    },
+    "xgboost": {
+      "roc_auc": 0.8560347722751815,
+      "pr_auc": 0.6701372203893668,
+      "brier": 0.1324790120124817,
+      "top_decile_lift": 2.906264323911383
+    },
+    "xgboost_calibrated": {
+      "roc_auc": 0.8573897543207006,
+      "pr_auc": 0.6702240561861355,
+      "brier": 0.13192735797047736,
+      "top_decile_lift": 2.933174178762414
+    }
+  },
+  "holdout_churn_rate": 0.2654364797728886,
+  "shap_mean_abs_top10": {
+    "Contract": 0.7833764553070068,
+    "Dependents": 0.5091838836669922,
+    "Tenure Months": 0.4325583279132843,
+    "Online Security": 0.22022511065006256,
+    "Tech Support": 0.20153340697288513,
+    "Total Charges": 0.1860872060060501,
+    "Monthly Charges": 0.17397284507751465,
+    "Payment Method": 0.16663630306720734,
+    "Internet Service": 0.16625098884105682,
+    "charge_per_tenure": 0.16289925575256348
+  },
+  "excluded_leakage_columns": [
+    "Churn Label",
+    "Churn Score",
+    "Churn Reason"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "average_treatment_effect_visit": 0.060983344486002164,
+  "learners": {
+    "response_model": {
+      "qini_auc": 0.021729324923571183,
+      "uplift_auc": 0.013397438352754119,
+      "uplift_at_30pct": 0.0750223777771073
+    },
+    "s_learner": {
+      "qini_auc": 0.036210930769918624,
+      "uplift_auc": 0.021871951931384352,
+      "uplift_at_30pct": 0.08152167374487182
+    },
+    "t_learner": {
+      "qini_auc": 0.027081420340550843,
+      "uplift_auc": 0.016023590638181782,
+      "uplift_at_30pct": 0.07682629165517732
+    },
+    "x_learner": {
+      "qini_auc": 0.03842482533061387,
+      "uplift_auc": 0.022813783003108618,
+      "uplift_at_30pct": 0.07991367793148552
+    },
+    "class_transformation": {
+      "qini_auc": 0.027934060788981686,
+      "uplift_auc": 0.016910996473868223,
+      "uplift_at_30pct": 0.0767096669725266
+    }
+  },
+  "best_learner": "x_learner",
+  "best_learner_deciles": [
+    {
+      "decile": 1,
+      "n": 1920,
+      "treated_rate": 0.2673107890499195,
+      "control_rate": 0.1415929203539823,
+      "observed_uplift": 0.1257178686959372
+    },
+    {
+      "decile": 2,
+      "n": 1920,
+      "treated_rate": 0.1697965571205008,
+      "control_rate": 0.10747663551401869,
+      "observed_uplift": 0.0623199216064821
+    },
+    {
+      "decile": 3,
+      "n": 1920,
+      "treated_rate": 0.15572519083969466,
+      "control_rate": 0.1,
+      "observed_uplift": 0.055725190839694655
+    },
+    {
+      "decile": 4,
+      "n": 1920,
+      "treated_rate": 0.16705336426914152,
+      "control_rate": 0.09728867623604466,
+      "observed_uplift": 0.06976468803309686
+    },
+    {
+      "decile": 5,
+      "n": 1920,
+      "treated_rate": 0.17821011673151751,
+      "control_rate": 0.11181102362204724,
+      "observed_uplift": 0.06639909310947027
+    },
+    {
+      "decile": 6,
+      "n": 1920,
+      "treated_rate": 0.16853035143769968,
+      "control_rate": 0.11826347305389222,
+      "observed_uplift": 0.05026687838380746
+    },
+    {
+      "decile": 7,
+      "n": 1920,
+      "treated_rate": 0.15569326103795508,
+      "control_rate": 0.10810810810810811,
+      "observed_uplift": 0.04758515292984697
+    },
+    {
+      "decile": 8,
+      "n": 1920,
+      "treated_rate": 0.1526479750778816,
+      "control_rate": 0.1069182389937107,
+      "observed_uplift": 0.04572973608417091
+    },
+    {
+      "decile": 9,
+      "n": 1920,
+      "treated_rate": 0.11363636363636363,
+      "control_rate": 0.07142857142857142,
+      "observed_uplift": 0.04220779220779221
+    },
+    {
+      "decile": 10,
+      "n": 1920,
+      "treated_rate": 0.14560862865947613,
+      "control_rate": 0.09485530546623794,
+      "observed_uplift": 0.05075332319323819
+    }
+  ]
+}
